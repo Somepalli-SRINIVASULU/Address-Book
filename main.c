@@ -45,10 +45,10 @@ int main() {
                 break;
             case 5: {
                 printf("Select sort criteria:\n");
-                printf("1. Sort by name\n");
-                printf("2. Sort by phone\n");
-                printf("3. Sort by email\n");
-                printf("4. Exit (cancel)\n");
+                printf("1. Sort by Name\n");
+                printf("2. Sort by Phone\n");
+                printf("3. Sort by Email\n");
+                printf("4. Exit (Cancel)\n");
                 int sortChoice;
                 printf("Enter your choice: ");
                 if (scanf("%d", &sortChoice) != 1) {
